@@ -1,0 +1,6 @@
+# Everything needed to RUN the API, plus the tools to TEST it (like dependencies + devDependencies).
+# Install with:  pip install -r requirements-dev.txt
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+moto[s3]==5.2.7

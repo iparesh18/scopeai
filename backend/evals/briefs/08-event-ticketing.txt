@@ -1,0 +1,9 @@
+Hi team - we organise about 20 indie music gigs a year (venues of 200-800 people).
+
+We pay a lot of fees to a big ticketing site, so we want our own ticket shop:
+- An events page listing upcoming gigs.
+- Fans buy tickets by card (Stripe is fine) and get the ticket by email with a QR code.
+- At the door, our staff scan QR codes with their phones to check people in, and a ticket can only be used once.
+- We need to see sales per event.
+Reserved seating maps would be nice one day but all our gigs are standing for now.
+We have about $20,000 and want to sell tickets for our autumn tour, which goes on sale in 10 weeks.

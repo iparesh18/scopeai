@@ -1,0 +1,9 @@
+Call notes - Paws & Claws Vet Clinic
+
+Receptionists spend half the day on the phone. The clinic wants:
+* Pet owners can book appointments online (check-up, vaccination, dental) with a chosen vet.
+* Owners get SMS reminders before appointments.
+* Owners get SMS reminders when their pet's vaccinations are due (yearly boosters).
+* Each pet has a simple record: name, species, breed, birthday, vaccination dates.
+* Reception staff see the day's appointment list.
+They mentioned online payments "maybe later". Budget around $15,000, no deadline mentioned.

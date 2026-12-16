@@ -1,0 +1,9 @@
+Hello, I run Hablamos, an online Spanish school.
+
+Right now I send lesson videos through Google Drive links and quizzes by email. I want my own learning platform:
+- Students can sign up and pay a monthly subscription by card.
+- Courses are made of lessons; each lesson has a video and a short quiz.
+- Students see their progress through each course.
+- I (the teacher) need to upload videos, create quizzes and see each student's quiz scores.
+- Nice to have: certificates when a student finishes a course, and live group classes in the future.
+I need it ready for the new school term in September. Budget is flexible, maybe $20-30k.

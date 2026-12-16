@@ -1,0 +1,16 @@
+# Keep secrets and local junk out of the image (like .gitignore, for Docker builds)
+.env
+.env.*
+!.env.example
+*.pem
+.git/
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+evals/
+local_storage/
+uploads/

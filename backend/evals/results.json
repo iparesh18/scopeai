@@ -1,0 +1,384 @@
+{
+  "passed": 9,
+  "total": 10,
+  "pass_rate": "9/10",
+  "note": "Latest result per brief, 2026-12-16. Run 1 crashed 6 briefs on a Windows console-encoding bug (fixed in app/main.py); they were re-run. 08 hit a dropped Neon connection on gpt-oss-120b (fixed: release_connection) and was re-run on gpt-oss-20b after the 120b daily quota ran out. Judge model: openai/gpt-oss-20b.",
+  "briefs": [
+    {
+      "brief": "01-yoga-studio",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 132, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All features listed in the scope and client promises are directly requested or necessary supporting work for the requested features. No additional features were added beyond what the brief asked for."
+        }
+      },
+      "passed": true,
+      "brief_id": "f6e39f5d-15c5-4696-a783-139c3795614f",
+      "total_hrs": 132,
+      "timeline": "3-4 weeks",
+      "similar_past_projects": [
+        "CoreFit - Fitness Studio Class Booking"
+      ],
+      "unanswered_questions": 1,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "02-plumbing-field-service",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 170, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All listed scope features and client promises directly correspond to the brief\u2019s requirements; no additional features are present."
+        }
+      },
+      "passed": true,
+      "brief_id": "72c64525-4d9a-46fe-bd18-5f244989385e",
+      "total_hrs": 170,
+      "timeline": "3-4 weeks",
+      "similar_past_projects": [],
+      "unanswered_questions": 3,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "03-nonprofit-volunteers",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 124, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": false,
+          "detail": "User authentication (email/password login); Automatic email reminder via SendGrid"
+        }
+      },
+      "passed": false,
+      "brief_id": "dad78130-6a9a-4700-b6e5-bbc89aea95e5",
+      "total_hrs": 124,
+      "timeline": "3-4 weeks",
+      "similar_past_projects": [],
+      "unanswered_questions": 3,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "04-realestate-ai-listings",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 182, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All listed scope items and client promises directly correspond to requests in the brief or are necessary supporting work; no additional features were introduced."
+        }
+      },
+      "passed": true,
+      "brief_id": "aad72723-fac1-4ce4-acb2-9f1e9b8f83a2",
+      "total_hrs": 182,
+      "timeline": "4-5 weeks",
+      "similar_past_projects": [
+        "LeadLens - Real Estate Lead CRM with AI"
+      ],
+      "unanswered_questions": 1,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "05-language-school-lms",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 136, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All features listed in the scope and client promises were explicitly requested or are necessary supporting work for requested features. No additional features were added beyond the client\u2019s brief."
+        }
+      },
+      "passed": true,
+      "brief_id": "a336fb8e-129c-4685-933c-c835e899f8ab",
+      "total_hrs": 136,
+      "timeline": "3-4 weeks",
+      "similar_past_projects": [
+        "CoreFit - Fitness Studio Class Booking",
+        "PawTrail - Dog Walking Booking Platform",
+        "Crumb & Co - Bakery Online Ordering"
+      ],
+      "unanswered_questions": 1,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "06-hr-leave-tracker",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 152, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All features listed in the scope and client promises are directly requested or necessary supporting work for those requests. No additional features were introduced."
+        }
+      },
+      "passed": true,
+      "brief_id": "c6d411ac-951e-408c-8d98-0baaafba89e2",
+      "total_hrs": 152,
+      "timeline": "3-4 weeks",
+      "similar_past_projects": [],
+      "unanswered_questions": 2,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "07-vet-clinic-reminders",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 102, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All features listed in the scope and client promises directly correspond to requests made in the brief; no additional features are present."
+        }
+      },
+      "passed": true,
+      "brief_id": "69257dae-19f0-40ba-8779-488bd322b523",
+      "total_hrs": 102,
+      "timeline": "2-3 weeks",
+      "similar_past_projects": [
+        "MediQ - Clinic Appointment Portal",
+        "PawTrail - Dog Walking Booking Platform",
+        "CoreFit - Fitness Studio Class Booking"
+      ],
+      "unanswered_questions": 3,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "08-event-ticketing",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 82, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All features listed in the scope and client promises directly correspond to requests made in the brief; no additional features are present."
+        }
+      },
+      "passed": true,
+      "brief_id": "ac223f79-ff67-4c15-b2d4-c4a444f20a92",
+      "total_hrs": 82,
+      "timeline": "6-7 weeks",
+      "similar_past_projects": [
+        "PawTrail - Dog Walking Booking Platform"
+      ],
+      "unanswered_questions": 1,
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "brief": "09-shopify-inventory-dashboard",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 116, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All features listed in the scope and client promises directly correspond to the client brief\u2019s requirements; no additional features were introduced."
+        }
+      },
+      "passed": true,
+      "brief_id": "c43e34b0-1562-41f6-a2bf-c07558b1225a",
+      "total_hrs": 116,
+      "timeline": "2-3 weeks",
+      "similar_past_projects": [],
+      "unanswered_questions": 1,
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "brief": "10-restaurant-feedback-ai",
+      "checks": {
+        "pipeline": {
+          "passed": true,
+          "detail": ""
+        },
+        "schema": {
+          "passed": true,
+          "detail": ""
+        },
+        "sections": {
+          "passed": true,
+          "detail": ""
+        },
+        "hours_add_up": {
+          "passed": true,
+          "detail": "feature sum 118, bad rows []"
+        },
+        "no_jargon": {
+          "passed": true,
+          "detail": ""
+        },
+        "no_invented": {
+          "passed": true,
+          "detail": "All listed scope items directly correspond to the client\u2019s brief and are necessary supporting work; no additional features were introduced."
+        }
+      },
+      "passed": true,
+      "brief_id": "a4cc9b96-8129-49fb-b49b-f993d4a8f83c",
+      "total_hrs": 118,
+      "timeline": "4-5 weeks",
+      "similar_past_projects": [
+        "LeadLens - Real Estate Lead CRM with AI"
+      ],
+      "unanswered_questions": 1,
+      "model": "openai/gpt-oss-120b"
+    }
+  ]
+}

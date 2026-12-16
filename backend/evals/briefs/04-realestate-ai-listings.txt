@@ -1,0 +1,9 @@
+Meeting notes - Harbor Realty (12 agents)
+
+The agents spend hours writing property listing descriptions. They want a tool where an agent enters
+the property details (bedrooms, size, features) and their rough notes, and AI writes a polished listing
+description they can edit and copy.
+They also want a simple lead tracker: each enquiry from their website contact form becomes a lead,
+agents can update the lead status (new, contacted, viewing booked, offer, closed) and add notes.
+The broker wants a dashboard showing how many leads each agent has and at what stage.
+Budget: up to $25k. Deadline: they'd like it in 2 months.

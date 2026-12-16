@@ -1,0 +1,8 @@
+Call notes - Rapid Pipe Plumbing (owner: Dave, 9 technicians)
+
+- Office staff take jobs by phone and write them on a whiteboard. Jobs get lost.
+- Wants an office screen to create jobs and assign them to a technician for a date and time slot.
+- Technicians need to see their jobs for the day on their phones, with the customer address, and mark a job as done.
+- When a job is booked, the customer should get a text message reminder the day before.
+- After a job, the office wants to send the invoice, and invoices must go into QuickBooks (they already use it).
+- Dave didn't mention a budget. He asked "how fast can you do it" but gave no date.

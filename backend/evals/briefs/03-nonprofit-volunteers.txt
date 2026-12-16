@@ -1,0 +1,11 @@
+From: Helping Hands Food Bank - volunteer coordinator
+
+We rely on about 150 volunteers and manage shifts in a giant spreadsheet.
+What we need:
+1. A page where volunteers sign up and choose shifts (packing, delivery driving, front desk).
+2. Each shift has a limit on how many volunteers it needs.
+3. Volunteers get a reminder email the day before their shift.
+4. We need to track how many hours each volunteer has done, because some need proof of hours for school.
+5. Coordinators need to see who is coming to each shift.
+Later on we'd like a portal for our donors, but that's a separate project.
+Our budget is small, around $8,000. No hard deadline.

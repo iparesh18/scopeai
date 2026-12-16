@@ -1,0 +1,7 @@
+Voice memo transcript - Marco, owner of 3 Trattoria Marco restaurants
+
+So, I want to know what customers really think. Idea: a QR code on every table. Customers scan it and leave
+a quick rating and a comment about food, service and atmosphere, no app download. Each restaurant's
+feedback is kept separate. Every Monday I want an email with an AI summary for each restaurant: what people
+loved, what they complained about, and anything urgent. And a page where I can read all the comments and
+filter by restaurant and rating. Budget maybe 10 thousand. I'd like it working within six weeks.

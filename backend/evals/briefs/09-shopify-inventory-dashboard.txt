@@ -1,0 +1,9 @@
+From: Ops lead, Kettle & Co (home goods brand)
+
+We run 3 Shopify stores (US, UK, EU) and keep stock levels in a shared spreadsheet that's always out of date.
+We want a dashboard that:
+- pulls product inventory from all 3 Shopify stores automatically,
+- shows stock per product across the stores in one table,
+- flags products that are below a reorder level we can set per product,
+- emails the ops team a daily low-stock summary.
+Only our ops team (4 people) will use it. Budget: $10-12k. Timeline: as soon as possible, ideally within a month.

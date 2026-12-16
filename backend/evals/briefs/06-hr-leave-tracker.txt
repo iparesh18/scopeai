@@ -1,0 +1,9 @@
+Internal request - People Ops, Northwind Logistics (300 staff)
+
+Leave requests are emailed to managers and tracked in Excel by HR. We need an internal web tool:
+- Employees log in with their Google Workspace account (we use Google for everything).
+- Employees request annual leave or sick leave for a date range and see their remaining balance.
+- Their manager approves or rejects the request.
+- Managers and employees get a Slack message when a request is submitted or decided.
+- HR can see a calendar of who is off, and export a monthly report as CSV.
+No budget was given yet. Target: before the new financial year on April 1st.
